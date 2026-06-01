@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://material-library.taiwanarch.com/sitemap.xml
