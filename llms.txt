@@ -1,0 +1,45 @@
+Architecture Material Library
+
+Architecture Material Library is a practical architecture library workspace for architect teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://material-library.taiwanarch.com/
+- https://material-library.taiwanarch.com/tool/
+- https://material-library.taiwanarch.com/workspace/
+- https://material-library.taiwanarch.com/reports/
+- https://material-library.taiwanarch.com/guides/
+- https://material-library.taiwanarch.com/library/
+- https://material-library.taiwanarch.com/templates/
+- https://material-library.taiwanarch.com/compare/
+- https://material-library.taiwanarch.com/checklists/
+- https://material-library.taiwanarch.com/integrations/
+- https://material-library.taiwanarch.com/settings/
+- https://material-library.taiwanarch.com/plans/
+- https://material-library.taiwanarch.com/faq/
+- https://material-library.taiwanarch.com/privacy/
+- https://material-library.taiwanarch.com/about/
+- https://material-library.taiwanarch.com/guides/define-terms-1/
+- https://material-library.taiwanarch.com/guides/compare-materials-2/
+- https://material-library.taiwanarch.com/guides/convert-units-3/
+- https://material-library.taiwanarch.com/guides/prepare-notes-4/
+- https://material-library.taiwanarch.com/guides/build-a-reference-set-5/
+- https://material-library.taiwanarch.com/guides/export-a-glossary-6/
+- https://material-library.taiwanarch.com/guides/define-terms-7/
+- https://material-library.taiwanarch.com/guides/compare-materials-8/
+- https://material-library.taiwanarch.com/guides/convert-units-9/
+- https://material-library.taiwanarch.com/guides/prepare-notes-10/
+- https://material-library.taiwanarch.com/guides/build-a-reference-set-11/
+- https://material-library.taiwanarch.com/guides/export-a-glossary-12/
+- https://material-library.taiwanarch.com/guides/define-terms-13/
+- https://material-library.taiwanarch.com/guides/compare-materials-14/
+- https://material-library.taiwanarch.com/guides/convert-units-15/
+- https://material-library.taiwanarch.com/guides/prepare-notes-16/
+- https://material-library.taiwanarch.com/guides/build-a-reference-set-17/
+- https://material-library.taiwanarch.com/guides/export-a-glossary-18/
+- https://material-library.taiwanarch.com/guides/define-terms-19/
+- https://material-library.taiwanarch.com/guides/compare-materials-20/
+- https://material-library.taiwanarch.com/guides/convert-units-21/
+- https://material-library.taiwanarch.com/guides/prepare-notes-22/
+- https://material-library.taiwanarch.com/guides/build-a-reference-set-23/
+- https://material-library.taiwanarch.com/guides/export-a-glossary-24/
+- https://material-library.taiwanarch.com/guides/define-terms-25/
